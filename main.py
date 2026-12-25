@@ -1,6 +1,6 @@
 import os
 
-LINE = "I didn't drop your call; I set it down gently after the fourth 'per my last email.' Even routers have limits."
+LINE = "Your call was stable, clear, and uninterrupted — suspicious behavior. I flagged it and disconnected you for review."
 
 
 def main():
