@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry, I panicked and rebooted. The blinking light was blinking and I took it personally."
+LINE = "I didn't drop your call; I set it down gently after the fourth 'per my last email.' Even routers have limits."
 
 
 def main():
