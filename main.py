@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry — they said 'quick question,' so my threat detection did what your calendar couldn't and ended the call."
+LINE = "They said 'quick question,' my threat detection declared a hostage situation, and I cut the call to negotiate your release."
 
 
 def main():
