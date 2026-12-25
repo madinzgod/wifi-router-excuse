@@ -1,6 +1,6 @@
 import os
 
-LINE = "Your call was stable, clear, and uninterrupted — suspicious behavior. I flagged it and disconnected you for review."
+LINE = "Sorry — they said 'quick question,' so my threat detection did what your calendar couldn't and ended the call."
 
 
 def main():
